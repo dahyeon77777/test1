@@ -1,0 +1,107 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    overflow-x: hidden;
+  }
+  
+
+  .gallery {
+    position: relative;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  
+
+  .background {
+    display: block;
+    position: relative;
+    width: 100%;
+    height: auto;
+    z-index: 0;
+  }
+  
+
+  .frame1,
+  .frame2,
+  .frame3,
+  .frame4,
+  .frame5 {
+    position: absolute;
+    display: block;
+    height: auto;
+    border: none;
+    padding: 0;
+    background: transparent;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease;
+  }
+  
+
+  .frame1 img,
+  .frame2 img,
+  .frame3 img,
+  .frame4 img,
+  .frame5 img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  
+ 
+  .frame1 {
+    left: 3.7%;
+    top: 32.5%;
+    width: 27.5%;
+    z-index: 3;
+  }
+  
+
+  
+  .frame2 {
+    left: 36.5%;
+    top: 18%;
+    width: 27.5%;
+    z-index: 2;
+  }
+  
+
+  .frame3 {
+    left: 36.5%;
+    top: 32.5%;
+    width: 27.5%;
+    z-index: 3;
+  }
+  
+  
+
+  .frame4 {
+    left: 36.3%;
+    top: 46.5%;
+    width: 27.8%;
+    z-index: 4;
+  }
+  
+
+  .frame5 {
+    left: 68.8%;
+    top: 31.5%;
+    width: 27.5%;
+    z-index: 3;
+  }
+  
+
+  .frame1:hover,
+  .frame2:hover,
+  .frame3:hover,
+  .frame4:hover,
+  .frame5:hover {
+    z-index: 100;
+    cursor: pointer;
+  }
+  
